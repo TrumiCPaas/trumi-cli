@@ -1,0 +1,30 @@
+{
+  "name": "@trumi/cli",
+  "version": "0.1.0-rc.4",
+  "description": "Verify one-time passwords from the terminal with the Trumi SDK",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TrumiCPaas/trumi-cli.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "trumi": "bin/trumi.mjs"
+  },
+  "files": [
+    "bin/trumi.mjs",
+    "bin/input.mjs",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node test/install.mjs"
+  },
+  "dependencies": {
+    "@trumi/sdk": "0.1.0-rc.4"
+  }
+}
