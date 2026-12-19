@@ -17,3 +17,7 @@ Para integrar Trumi en una aplicación, consultá el [SDK de Node.js](https://gi
 ## Participar
 
 [Cómo contribuir](CONTRIBUTING.md) · [Reportar una vulnerabilidad en privado](SECURITY.md)
+
+## Licencia
+
+[MIT](LICENSE) · Copyright (c) 2026 Lucas Marquez
