@@ -1,0 +1,47 @@
+name: CLI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: CLI / Node ${{ matrix.node }} / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: [22, 24]
+    steps:
+      - name: Check out the CLI
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          path: trumi-cli
+          persist-credentials: false
+      - name: Check out the matching SDK
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: TrumiCPaas/trumi-node
+          ref: cc25aaf600a0f18a3261257ac64442ccbb8a1a84
+          path: trumi-node
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - name: Install SDK build tools
+        working-directory: trumi-node
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Build and pack the SDK
+        working-directory: trumi-node
+        run: npm pack --offline
+      - name: Install and test both archives offline
+        working-directory: trumi-cli
+        run: npm run check -- ../trumi-node/trumi-sdk-0.1.0-rc.4.tgz
