@@ -1,23 +1,23 @@
 # Trumi CLI
 
-Herramienta de línea de comandos para probar la verificación de códigos de un solo uso (OTP) desde la terminal y automatizar pruebas con scripts.
+Test one-time password (OTP) flows from your terminal or a script.
 
-**En preparación.** El paquete previsto es `@trumi/cli` y el comando será `trumi`. Todavía no hay una versión pública para instalar.
+**In development.** The planned npm package is `@trumi/cli` and the command will be `trumi`. There is no public release to install yet.
 
-## Uso previsto
+## Planned commands
 
-- Iniciar una verificación, comprobar un código y validar el resultado.
-- Probar qué ocurre al pedir un reenvío o cancelar una verificación.
-- Procesar la salida en formato JSON desde un script.
+- Start a verification, check the code, and validate the resulting assertion.
+- Request a new code or cancel a pending verification.
+- Read JSON output from a script.
 
-Evitá incluir secretos en los argumentos de la terminal. Pueden quedar guardados en el historial.
+Keep secrets out of command-line arguments. Your shell may save them in its history.
 
-Para integrar Trumi en una aplicación, consultá el [SDK de Node.js](https://github.com/TrumiCPaas/trumi-node). Los [ejemplos](https://github.com/TrumiCPaas/trumi-examples) incluirán recorridos desde la terminal.
+For server applications, see the [Node.js SDK](https://github.com/TrumiCPaas/trumi-node). The [examples repository](https://github.com/TrumiCPaas/trumi-examples) will include terminal walkthroughs.
 
-## Participar
+## Contributing
 
-[Cómo contribuir](CONTRIBUTING.md) · [Reportar una vulnerabilidad en privado](SECURITY.md)
+[Contribution guidelines](CONTRIBUTING.md) · [Report a vulnerability privately](SECURITY.md)
 
-## Licencia
+## License
 
 [MIT](LICENSE) · Copyright (c) 2026 Lucas Marquez
