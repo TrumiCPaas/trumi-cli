@@ -1,7 +1,7 @@
-# Reportes de seguridad
+# Reporting a vulnerability
 
-Si encontrás una vulnerabilidad en `trumi-cli`, [enviá un informe privado a través de GitHub](https://github.com/TrumiCPaas/trumi-cli/security/advisories/new). También podés abrir la pestaña **Security** de este repositorio y elegir **Report a vulnerability**.
+If you find a vulnerability in `trumi-cli`, [submit a private report on GitHub](https://github.com/TrumiCPaas/trumi-cli/security/advisories/new). You can also open the **Security** tab and select **Report a vulnerability**.
 
-Incluí la versión o el enlace al archivo afectado, el impacto y los pasos para reproducir el problema con datos ficticios. Omití credenciales, códigos de verificación, datos personales y registros sin anonimizar.
+Include the affected version or file, the impact, and steps to reproduce the issue with synthetic data. Omit credentials, verification codes, personal information, and raw logs.
 
-Evitá publicar los detalles en issues, comentarios o pull requests.
+Keep vulnerability details out of public issues, comments, and pull requests.

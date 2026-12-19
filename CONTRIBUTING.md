@@ -1,7 +1,7 @@
-# Cómo contribuir
+# Contributing
 
-Para señalar un error en la documentación o proponer una mejora, revisá los [issues abiertos](https://github.com/TrumiCPaas/trumi-cli/issues). Si tu propuesta es nueva, indicá qué querés lograr y qué parte de la documentación cambiarías.
+Check the [open issues](https://github.com/TrumiCPaas/trumi-cli/issues) before reporting a bug or suggesting an improvement. For a new issue, describe what you expected, what happened, and how to reproduce it.
 
-Para enviar una corrección, creá una rama en tu copia del repositorio y abrí un pull request hacia `main`. Explicá el cambio y cómo lo verificaste. Revisá los enlaces en la vista previa y usá datos ficticios en los ejemplos.
+Create a branch in your fork and open a pull request against `main`. Explain what changed and how you tested it. Check links in the preview and use synthetic data in examples.
 
-Si el problema afecta a la seguridad, usá el [canal privado](SECURITY.md).
+For security issues, follow the [private reporting process](SECURITY.md).
